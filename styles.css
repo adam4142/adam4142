@@ -304,3 +304,10 @@ nav .right a span {
 
 }
 
+/* Ensure mobile and tablets stay at a natural 100% scale */
+@media screen and (max-width: 1023px) {
+  body {
+    zoom: 1.0;
+    -moz-transform: scale(1.0);
+  }
+}
